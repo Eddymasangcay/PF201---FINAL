@@ -50,6 +50,7 @@ Overall, United Transportations System serves as a practical foundation for unde
 ### Database Structure Overview  
 Design and relationship mapping for the **United Transportations System**
 </div>
+
 ```mermaid
 erDiagram
     tbl_user ||--o{ tbl_booking : makes
@@ -64,6 +65,7 @@ erDiagram
         TEXT u_status
         TEXT u_pass
     }
+    
     tbl_transportation {
         INTEGER t_id PK
         TEXT t_name
